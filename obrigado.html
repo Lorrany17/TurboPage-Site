@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento Confirmado! 🎉 | TurboPage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta8PUbWzsvo8fHnJL6+dfscXo/WO/Eg+gdngjtmMgoPzGg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    // Usando cores padrão do Tailwind, não precisamos definir novas aqui.
+                    // Fundo: slate-900, Acentuação: emerald-500
+                }
+            }
+        }
+    </script>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+</head>
+
+<body class="font-sans antialiased bg-slate-900 text-gray-100 min-h-screen flex flex-col justify-between items-center p-4">
+
+    <main class="flex flex-col items-center justify-center text-center py-12 px-4 max-w-4xl mx-auto flex-grow">
+        <div class="mb-8 relative">
+            <span class="absolute top-0 left-0 w-full h-full bg-emerald-500 rounded-full opacity-20 animate-ping"></span>
+            <i class="fa-solid fa-circle-check text-8xl md:text-9xl text-emerald-500 relative z-10 drop-shadow-lg"></i>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+            Pagamento Confirmado!<br>Bem-vindo(a) a bordo! 🚀
+        </h1>
+
+        <p class="text-lg md:text-xl text-gray-300 mb-12 max-w-2xl">
+            Recebemos seu pedido com sucesso. O próximo passo é crucial: preencha o formulário para iniciarmos a criação do seu site.
+        </p>
+
+        <a href="https://forms.gle/58bjH2m5ui5ww9zRA" target="_blank" rel="noopener noreferrer"
+           class="group relative inline-flex items-center justify-center overflow-hidden rounded-xl p-0.5 font-bold text-white shadow-2xl shadow-emerald-500/30 transition-all duration-300 hover:scale-105 hover:shadow-emerald-500/50 focus:outline-none focus:ring-[3px] focus:ring-emerald-400">
+            
+            <span class="absolute inset-0 h-full w-full bg-gradient-to-br from-emerald-600 via-emerald-500 to-teal-400 opacity-100 transition-all duration-300 group-hover:bg-gradient-to-br group-hover:from-emerald-500 group-hover:via-teal-400 group-hover:to-emerald-400"></span>
+            
+            <span class="relative flex items-center gap-3 rounded-xl bg-slate-900/20 px-10 py-5 text-xl md:text-2xl lg:text-3xl uppercase tracking-wide transition-all duration-300 group-hover:bg-transparent group-hover:text-white">
+                Preencher Formulário Agora
+                <i class="fa-solid fa-arrow-right-long animate-pulse"></i>
+            </span>
+        </a>
+    </main>
+
+    <footer class="mt-auto py-6 text-slate-500 text-sm text-center w-full">
+        <p>&copy; 2026 TurboPage Systems. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
